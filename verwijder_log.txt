@@ -1,0 +1,3 @@
+[2026-04-09 19:21:32] Verwijderd door: ::1 - ID: 3 - Naam: nadir
+[2026-04-10 08:36:00] Verwijderd door: ::1 - ID: 5 - Naam: pieter
+[2026-04-10 11:39:30] Verwijderd door: ::1 - ID: 8 - Naam: adriaan
